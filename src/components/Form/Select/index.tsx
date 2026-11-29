@@ -26,7 +26,7 @@ return (
                     side="bottom" 
                     position="popper"
                     sideOffset={8}
-                    className="z-10 shadow-sm w-[--radix-select-trigger-width] overflow-hidden rounded-lg border border-zinc-300 bg-white" 
+                    className="z-10 shadow-sm w-[--radix-select-trigger-width] animate-slideDownAndFade overflow-hidden rounded-lg border border-zinc-300 bg-white" 
                     >
                         
                         <SelectPrimitive.Viewport className="outline-none">
